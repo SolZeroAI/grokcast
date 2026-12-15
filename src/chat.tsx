@@ -399,6 +399,21 @@ function ChatView({
           </ActionPanel>
         }
       />
+      {/* Tinycast does not offer an empty view's actions, so a typed question gets a row of its own. */}
+      {askAction !== null && turns.length === 0 && attachments.length === 0 && Option.isNone(failure) ? (
+        <List.Item
+          id="ask"
+          title={searchText.trim()}
+          icon={Icon.SpeechBubble}
+          accessories={[{ text: "Ask Grok" }]}
+          actions={
+            <ActionPanel>
+              {askAction}
+              {commonActions}
+            </ActionPanel>
+          }
+        />
+      ) : null}
       {attachments.length > 0 && !asking ? (
         <List.Item
           id="attachments"
