@@ -4,6 +4,6 @@ packages:
     type: patch
 ---
 
-## Ask Grok from a new chat in Tinycast
+## Start a new chat from the keyboard in Tinycast
 
-In a new Grok Chat, your question now shows as a row with **Ask Grok**. Press Return to send it. Before, Tinycast did not offer Ask Grok in a new chat, so Return did nothing.
+A new Grok Chat now shows a **Dictate Message** row. Press Return or ⌘⇧D to dictate your question, or type it. When you type, your question shows as a row with **Ask Grok**. Press Return to send it. Before, Tinycast offered no actions in a new chat, so Return did nothing.
